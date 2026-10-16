@@ -24,6 +24,8 @@ dist/
 *.enc
 evidences/
 dossiers/
+ai_edge/test_images/*
+!ai_edge/test_images/README.md
 
 # OS / editor
 .DS_Store
