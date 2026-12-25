@@ -156,7 +156,7 @@ O script de criação, com o dicionário de dados completo, está em [`database/
 | Infraestrutura | Docker, Docker Compose, GitHub Actions | Em uso |
 | IA no edge | Python, Ultralytics YOLOv8, OpenCV, ByteTrack/DeepSORT | Planejada |
 | Backend | Python, Flask, SQLAlchemy, Alembic, Flask-SocketIO, Flask-JWT-Extended, pyotp, ReportLab | Planejada |
-| Frontend | React, Vite, TypeScript, Tailwind CSS | Planejada |
+| Frontend | React, Vite, TypeScript, Tailwind CSS | Implementado, aguarda o backend |
 
 ---
 
@@ -232,7 +232,7 @@ O `-v` apaga também o volume do banco. Sem ele, os dados permanecem para a pró
 | [Emenda ao SRS para a v1.4](docs/SRS_v1.4_emenda.md) | O que muda na especificação de requisitos com a identificação automatizada |
 | [Banco de dados](database/README.md) · [Migrações](migrations/README.md) | Schema, carga de demonstração e histórico de mudanças do banco |
 | [IA no edge](ai_edge/README.md) · [Backend](backend/README.md) · [Frontend](frontend/README.md) | O contrato de cada aplicação: o que cada arquivo fará |
-| [Scripts](scripts/README.md) · [Configuração](config/README.md) · [Integração contínua](.github/README.md) | Ferramentas de apoio ao desenvolvimento |
+| [Scripts](scripts/README.md) · [Configuração](config/README.md) · [Integração contínua](docs/ci.md) | Ferramentas de apoio ao desenvolvimento |
 
 <details>
 <summary><strong>Estrutura completa do repositório</strong></summary>
