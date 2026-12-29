@@ -19,6 +19,11 @@ Sistema de visão computacional que acompanha, em tempo real, o uso de Equipamen
 - **Desenvolvimento:** [Arquitetura](#arquitetura), [Como executar](#como-executar) e [Documentação](#documentação).
 - **Alguma sigla desconhecida:** [Glossário](#glossário-de-siglas).
 
+![Tela de login do painel do gestor do BioShield AI](docs/screenshots/home.png)
+
+*Tela de login do painel do gestor (frontend implementado, aguardando o backend — ver
+[Estado do projeto](#estado-do-projeto)).*
+
 ---
 
 ## O problema
